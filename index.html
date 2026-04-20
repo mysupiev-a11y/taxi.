@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gentra Taxi</title>
+    <style>
+        body {
+            background-color: #121212;
+            color: #ffcc00;
+            font-family: 'Segoe UI', sans-serif;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        h1 { margin-bottom: 25px; font-size: 2.2rem; text-transform: uppercase; letter-spacing: 2px; }
+        .container { display: flex; flex-direction: column; gap: 12px; width: 90%; max-width: 350px; }
+        .btn {
+            background: #ffcc00;
+            color: black;
+            padding: 18px;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: 0.3s;
+            border: none;
+        }
+        .btn:hover { background: #ffdb4d; transform: scale(1.03); }
+        .price-box {
+            background: #1e1e1e;
+            color: #ffcc00;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid #ffcc00;
+            font-size: 0.95rem;
+            line-height: 1.5;
+        }
+        .price-item { margin-bottom: 5px; }
+        .price-val { color: white; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <h1>GENTRA TAXI</h1>
+    
+    <div class="container">
+        <a href="tel:+998919415525" class="btn">СВЯЗАТЬСЯ СО МНОЙ</a>
+
+        <a href="https://t.me/fede818" target="_blank" class="btn">TELEGRAM</a>
+
+        <div class="price-box">
+            <div class="price-item">ПЕРЕДНЕЕ СИДЕНЬЕ: <br><span class="price-val">180.000 СУМ</span></div>
+            <div style="margin: 10px 0; border-top: 1px dashed #444;"></div>
+            <div class="price-item">ЗАДНИЕ СИДЕНЬЯ: <br><span class="price-val">140.000 СУМ</span></div>
+            <div style="font-size: 0.8rem; color: #888; margin-top: 5px;">(цена за 1 человека)</div>
+        </div>
+    </div>
+
+</body>
+</html>
